@@ -28,7 +28,7 @@ int main()
     }
     else
     {
-        // Read integers from the file and compute sum and count
+        // Read integers from the file and compute sum & count
         while (fscanf(file, "%d", &number) == 1)
         {
             sum += number;
